@@ -117,14 +117,14 @@ create policy "sns_comments 삭제 허용"
 
 -- ------------------------------------------------------------
 -- 3. 테스트 계정 시드
---    README 기준: 아이디 guest / 비밀번호 guest1234
+--    README 기준: 아이디 guest / 비밀번호 (환경변수로 관리)
 --    (mini_sns 는 평문 비밀번호를 그대로 비교하는 학습용 구조입니다)
 -- ------------------------------------------------------------
 
 insert into public.sns_users (username, password, nickname, profile_image_url)
 values (
   'guest',
-  'guest1234',
+  'CHANGE_ME',
   '맛집탐험가',
   'https://api.dicebear.com/9.x/adventurer/svg?seed=guest&backgroundColor=ffd8a8'
 );
